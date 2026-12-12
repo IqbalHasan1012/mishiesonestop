@@ -14,9 +14,15 @@ navigation.querySelectorAll('a').forEach((link) => {
   });
 });
 
+const artworkInput = document.querySelector('input[name="artwork"]');
+const fileName = document.querySelector('#file-name');
+artworkInput.addEventListener('change', () => {
+  fileName.textContent = artworkInput.files.length ? artworkInput.files[0].name : 'Choose a file, or leave this blank for now.';
+});
+
 document.querySelector('#quote-form').addEventListener('submit', (event) => {
   event.preventDefault();
   const note = document.querySelector('#form-note');
-  note.textContent = 'Thanks for sharing your idea! This preview form is ready to connect to email or PHP.';
+  note.textContent = 'Thank you! This website preview does not send form data yet. Online quote delivery and file uploads will be connected in the PHP version.';
   note.setAttribute('role', 'status');
 });
