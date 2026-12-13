@@ -91,3 +91,6 @@
 
 .product-pvc .product-art{background:#142b3a}.product-pvc .mini-product-photo{position:relative;z-index:1;width:176px;height:148px;object-fit:cover;mix-blend-mode:screen;transform:scale(1.08)}.product-feature-pvc .feature-image{aspect-ratio:1.55;background:#142b3a}.product-feature-pvc .feature-image img{object-fit:cover;mix-blend-mode:screen;transform:scale(1.12)}.product-feature-pvc .feature-image>span{display:none}@media(max-width:390px){.product-pvc .mini-product-photo{width:145px;height:128px}}
 
+
+.product-embroidered .product-art{background:#e7edf1}.product-embroidered .mini-product-photo{position:relative;z-index:1;width:150px;height:150px;object-fit:cover;border:5px solid #fff;box-shadow:0 8px 20px #18344a28;transform:rotate(-2deg)}@media(max-width:390px){.product-embroidered .mini-product-photo{width:128px;height:128px}}
+
