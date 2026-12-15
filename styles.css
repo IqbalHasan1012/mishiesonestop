@@ -97,4 +97,5 @@
 /* Transparent product cutouts: show the complete patch without photo frames. */
 .mini-product-photo{object-fit:contain!important;object-position:center!important;background:transparent!important;border:0!important;box-shadow:none!important;mix-blend-mode:normal!important;transform:none!important;border-radius:0!important;width:min(86%,230px)!important;height:86%!important}
 .feature-image img{object-fit:contain!important;object-position:center!important;background:transparent!important;mix-blend-mode:normal!important;transform:none!important}
-.product-sublimation .mini-product-photo{width:min(90%,260px)!important;height:86%!important}
+.product-sublimation .mini-product-photo{width:min(90%,260px)!important;height:86%!important}/* Match the PVC product card and detail panel to the light product-card background. */
+.product-pvc .product-art,.product-feature-pvc .feature-image{background:#e7edf1!important}
